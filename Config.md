@@ -1,0 +1,1 @@
+Config things will go here, don't worry about it, i got this under control
